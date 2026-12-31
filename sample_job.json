@@ -1,0 +1,23 @@
+{
+  "name": "sample_qualified_leads",
+  "source": {
+    "type": "local",
+    "path": "sample_data/source_leads.csv"
+  },
+  "destination": {
+    "type": "local",
+    "path": "sample_data/qualified_leads.csv",
+    "mode": "replace"
+  },
+  "transform": {
+    "selected_columns": ["name", "email", "phone", "city", "status"],
+    "rename_map": {
+      "name": "Full Name",
+      "email": "Email Address"
+    },
+    "filter_column": "status",
+    "filter_operator": "equals",
+    "filter_value": "Qualified",
+    "dedupe_columns": ["email"]
+  }
+}

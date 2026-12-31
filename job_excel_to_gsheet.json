@@ -1,0 +1,22 @@
+{
+  "name": "excel_to_google_sheet",
+  "source": {
+    "type": "local",
+    "path": "sample_data/sample_leads.xlsx",
+    "sheet_name": "Leads"
+  },
+  "destination": {
+    "type": "gsheet",
+    "sheet_ref": "PASTE_YOUR_GOOGLE_SHEET_URL_OR_ID_HERE",
+    "worksheet_name": "Sheet1",
+    "mode": "append"
+  },
+  "transform": {
+    "selected_columns": ["name", "email", "phone", "status", "city", "source", "score"],
+    "rename_map": {},
+    "filter_column": null,
+    "filter_operator": null,
+    "filter_value": null,
+    "dedupe_columns": ["email"]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "source": {
+    "type": "local",
+    "path": "sample_data/sample_leads.xlsx",
+    "sheet_name": "Leads",
+    "phone_column": "phone"
+  },
+  "message_type": "template",
+  "meta_template": {
+    "name": "welcome_company_info",
+    "language_code": "en_US",
+    "body_parameters": [
+      "name",
+      "company_name",
+      "program",
+      "price",
+      "company_details"
+    ]
+  },
+  "company": {
+    "name": "Talk and Win",
+    "details": "We help you build clarity, confidence, and courage — so your voice creates real impact, wherever you are.",
+    "website": "https://www.talkandwin.in",
+    "contact": "+91-98000-00000",
+    "default_program": "3C Course: Master Communication, Confidence and Courage",
+    "default_prices": "₹399 (original ₹1,679)"
+  },
+  "programs": {
+    "3C Course": {
+      "details": "Master Communication, Confidence and Courage for personal and professional success (1 Week). Link: https://www.talkandwin.in/courses/3c-course-master-communication-confidence-and-courage",
+      "price": "₹399 (was ₹1,679)"
+    }
+  },
+  "faq": {
+    "fee": "The 3C Course is available at ₹399 (original ₹1,679). Reply here if you'd like the enrollment link!",
+    "price": "The 3C Course is currently ₹399 (original ₹1,679). Enroll here: https://www.talkandwin.in/courses/3c-course-master-communication-confidence-and-courage",
+    "timing": "The 3C Course is a 1-week program designed to fit flexibly around your schedule."
+  },
+  "text_template": "Hi {name}! Welcome to {company_name}.\n\nAbout us: {company_details}\n\nProgram: {program}\nDetails: {program_details}\nPricing: {price}\n\nWebsite: {company_website}\nNeed help or have questions? Reply here or contact {company_contact}.",
+  "sending": {
+    "default_country_code": "91",
+    "delay_seconds": 0.5,
+    "max_retries": 3,
+    "dedupe_within_run": true,
+    "update_sheet": true,
+    "save_every": 25
+  }
+}
