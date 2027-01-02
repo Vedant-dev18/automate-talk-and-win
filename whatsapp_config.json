@@ -1,8 +1,8 @@
 {
   "source": {
-    "type": "local",
-    "path": "sample_data/sample_leads.xlsx",
-    "sheet_name": "Leads",
+    "type": "gsheet",
+    "sheet_ref": "https://docs.google.com/spreadsheets/d/1JWovf5MhrwojWelTrWtwybgRSNGhTc3Tqj_tecVa74E/edit?usp=sharing",
+    "worksheet_name": "Sheet1",
     "phone_column": "phone"
   },
   "message_type": "template",

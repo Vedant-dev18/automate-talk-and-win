@@ -9,7 +9,7 @@
     "type": "gsheet",
     "sheet_ref": "https://docs.google.com/spreadsheets/d/1JWovf5MhrwojWelTrWtwybgRSNGhTc3Tqj_tecVa74E/edit?usp=sharing",
     "worksheet_name": "Sheet1",
-    "mode": "append"
+    "mode": "replace"
   },
   "transform": {
     "selected_columns": ["name", "email", "phone", "status", "city", "source", "score"],
