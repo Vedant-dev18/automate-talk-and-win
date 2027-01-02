@@ -7,7 +7,7 @@
   },
   "destination": {
     "type": "gsheet",
-    "sheet_ref": "PASTE_YOUR_GOOGLE_SHEET_URL_OR_ID_HERE",
+    "sheet_ref": "https://docs.google.com/spreadsheets/d/1JWovf5MhrwojWelTrWtwybgRSNGhTc3Tqj_tecVa74E/edit?usp=sharing",
     "worksheet_name": "Sheet1",
     "mode": "append"
   },

@@ -25,6 +25,7 @@
   - App **Published** (`live mode`) and subscribed to WABA (`1793662151702987/subscribed_apps` → `success: true`)
   - **Live real-time WhatsApp auto-reply VERIFIED end-to-end** (incoming `'Price'` → automatic Talk and Win reply delivered on WhatsApp!)
   - **Vercel Serverless 24/7 LIVE & VERIFIED:** `https://talk-and-win-whatsapp.vercel.app` (auto-replies verified end-to-end with NO local server/Cloudflare needed!)
+  - **Google Sheets LIVE & CONNECTED:** `credentials/service_account.json` configured (kept private by `.gitignore`), `job_excel_to_gsheet.json` verified `[OK]` (`tabs=['Sheet1']`)
   - Added `--check` flag to `whatsapp_runner.py` to verify Meta token & Phone Number ID cleanly
 
 ## Next Steps (When Resuming)
