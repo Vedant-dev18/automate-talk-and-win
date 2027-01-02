@@ -8,7 +8,7 @@
   "message_type": "template",
   "meta_template": {
     "name": "welcome_company_info",
-    "language_code": "en_US",
+    "language_code": "en",
     "body_parameters": [
       "name",
       "company_name",

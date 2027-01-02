@@ -19,7 +19,8 @@
   - Permanent System User Token (`whatsapp-bot`, Admin, never expires) saved privately in `.env`
   - Test Phone Number ID added to `.env`
   - Verified live WhatsApp delivery from Python for both `hello_world` template and custom **Talk and Win** message
-  - Submitted Meta Message Template `welcome_company_info` (`en_US`, 5 variables) for review; switched `whatsapp_config.json` to `"message_type": "template"`
+  - Meta Message Template `welcome_company_info` (`en`, 5 variables) **APPROVED & ACTIVE**; verified live delivery from Python (`wamid...`)
+  - GitHub repository live: `https://github.com/Vedant-dev18/automate-talk-and-win`
   - Verified live Meta Webhook (`Configure Webhooks` ✅) pointing to `whatsapp_webhook.py` via Cloudflare Tunnel (`cloudflared`)
   - App **Published** (`live mode`) and subscribed to WABA (`1793662151702987/subscribed_apps` → `success: true`)
   - **Live real-time WhatsApp auto-reply VERIFIED end-to-end** (incoming `'Price'` → automatic Talk and Win reply delivered on WhatsApp!)
