@@ -52,7 +52,7 @@ class handler(BaseHTTPRequestHandler):
         parsed = urlparse(self.path)
         params = parse_qs(parsed.query)
 
-        if "hub.mode" in params or parsed.path.endswith("/webhook"):
+        if "hub.mode" in params or "hub.verify_token" in params:
             mode = (params.get("hub.mode") or [""])[0]
             token = (params.get("hub.verify_token") or [""])[0]
             challenge = (params.get("hub.challenge") or [""])[0]
@@ -102,3 +102,4 @@ class handler(BaseHTTPRequestHandler):
             print(f"[AUTO-REPLY] {msg['from']} asked {msg['text']!r} -> {status}")
 
         self._send_json(200, {"status": "ok", "processed": len(incoming)})
+
